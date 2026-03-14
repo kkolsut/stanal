@@ -1,0 +1,2 @@
+[console_scripts]
+stanal = stanal.cli:app

@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: stanal
+Version: 0.1.0
+Summary: DSLR Astronomical Photometry & Variable Star Analysis Pipeline
+Requires-Python: >=3.9
+Requires-Dist: rawpy
+Requires-Dist: numpy
+Requires-Dist: astropy>=5.0
+Requires-Dist: ccdproc>=2.4
+Requires-Dist: typer>=0.9
+Requires-Dist: scipy
+Provides-Extra: full
+Requires-Dist: sep; extra == "full"
+Requires-Dist: astroquery; extra == "full"
+Requires-Dist: watchdog; extra == "full"
+Requires-Dist: matplotlib; extra == "full"
+Requires-Dist: sqlalchemy; extra == "full"
+Requires-Dist: psycopg2-binary; extra == "full"
